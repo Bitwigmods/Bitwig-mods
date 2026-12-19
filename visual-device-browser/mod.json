@@ -1,0 +1,50 @@
+{
+  "manifest_version": 2,
+  "mod": {
+    "id": "visual-device-browser",
+    "name": "Browser: Visual Device Browser",
+    "area": "Browser",
+    "version": "4.7.0",
+    "author": "Johan & ChatGPT",
+    "description": "Browse devices and effects with custom thumbnails. Up to 25 thumbnails free. Gumroad license for more.",
+    "documentation": "readme"
+  },
+  "built_against": {
+    "bitwig_version": "6.1.10",
+    "platform": "windows",
+    "architecture": "x64"
+  },
+  "targets": {},
+  "hooks": [],
+  "resources": {
+    "readme": {
+      "kind": "file",
+      "path": "README.md",
+      "media_type": "text/markdown"
+    }
+  },
+  "requires": [
+    {
+      "id": "browser-framework",
+      "min_version": "0.4.0-dev.1"
+    },
+    {
+      "id": "preferences-composition-framework",
+      "min_version": "1.0.0"
+    }
+  ],
+  "registrations": [
+    {
+      "id": "browser",
+      "consumer": "browser-framework",
+      "descriptor": "browser.properties",
+      "jar": "helper.jar"
+    },
+    {
+      "id": "preferences",
+      "consumer": "preferences-composition-framework",
+      "descriptor": "preferences.properties",
+      "jar": "helper.jar"
+    }
+  ]
+}

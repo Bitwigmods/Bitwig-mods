@@ -3,9 +3,9 @@
   "mod": {
     "id": "inspector-font-control",
     "name": "Inspector: Inspector Font Control",
-    "version": "1.4.0",
+    "version": "1.5.1",
     "author": "Johan & ChatGPT",
-    "description": "Customize Inspector fonts and text colors. Free color preview. Applying changes requires a separate Gumroad license. Experimental.",
+    "description": "Style Inspector labels and numbers. Free color preview. License required to apply. Experimental.\nhttps://bitwigmods.com\nhttps://bitwigmods.gumroad.com\nhttps://bitwigmods.com/#manuals",
     "documentation": "readme"
   },
   "built_against": {
@@ -112,12 +112,5 @@
       "descriptor": "preferences.properties",
       "jar": "helper.jar"
     }
-  ],
-  "resources": {
-    "readme": {
-      "kind": "file",
-      "path": "README.md",
-      "media_type": "text/markdown"
-    }
-  }
+  ]
 }

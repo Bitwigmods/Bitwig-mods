@@ -1,4 +1,11 @@
-# Inspector Font Control 1.5
+# Inspector Font Control 1.5.1
+
+[https://bitwigmods.com](https://bitwigmods.com)
+
+[https://bitwigmods.gumroad.com](https://bitwigmods.gumroad.com)
+
+[https://bitwigmods.com/#manuals](https://bitwigmods.com/#manuals)
+
 Experimental Patchbay mod for Bitwig Studio 6.1.10 Windows x64. Requires Preferences Composition Framework 1.0.0 or later and the matching Patchbay map. No other theme or browser mod is required.
 In Settings → Mods → Inspector Font Control choose Text and heading color or Number color → Open palette…. Select a swatch to preview Track volume and −12.5 dB together. Current and New show the color codes. Apply saves the chosen color. Cancel discards it. Gold and Theme default are also available directly in each menu. The preview uses a sample font and white to represent theme-controlled text.
 

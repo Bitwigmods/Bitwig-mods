@@ -1,11 +1,12 @@
 {
   "manifest_version": 2,
   "mod": {
-    "id": "inspector-font-control",
-    "name": "Inspector Font Control",
-    "version": "1.5.0",
+    "id": "visual-device-browser",
+    "name": "Browser: Visual Device Browser",
+    "area": "Browser",
+    "version": "4.8.2",
     "author": "Johan & ChatGPT",
-    "description": "Inspector fonts and text colors for Windows 6.1.10 (experimental)",
+    "description": "Browse plugins by thumbnail. Up to 25 free. License required for more.\nhttps://bitwigmods.com\nhttps://bitwigmods.gumroad.com\nhttps://bitwigmods.com/#manuals",
     "documentation": "readme"
   },
   "built_against": {
@@ -13,99 +14,32 @@
     "platform": "windows",
     "architecture": "x64"
   },
-  "helper": {
-    "jar": "helper.jar",
-    "class": "johan.inspector.InspectorControl"
-  },
-  "targets": {
-    "doo.sxw": {
-      "kind": "method",
-      "owner": "doo",
-      "name": "sxw",
-      "descriptor": "(Leho;Ldws;)Lcom/bitwig/graphics/OMF;"
-    },
-    "dws.sxw": {
-      "kind": "method",
-      "owner": "dws",
-      "name": "sxw",
-      "descriptor": "(Lcom/bitwig/graphics/mew;Ldws;Lcom/bitwig/base/geom/h1p;)V"
-    },
-    "dws.direct": {
-      "kind": "method",
-      "owner": "dws",
-      "name": "c_",
-      "descriptor": "(Lcom/bitwig/graphics/mew;)V"
-    },
-    "dws.layer": {
-      "kind": "method",
-      "owner": "dws",
-      "name": "sxw",
-      "descriptor": "(Lcom/bitwig/graphics/mew;D)V"
+  "targets": {},
+  "hooks": [],
+  "resources": {
+    "readme": {
+      "kind": "file",
+      "path": "README.md",
+      "media_type": "text/markdown"
     }
   },
-  "hooks": [
-    {
-      "id": "inspector-prepare-font",
-      "target": "doo.sxw",
-      "transform": "INSERT_AT_ENTRY",
-      "bridge": {
-        "method": "prepareFont",
-        "descriptor": "(Ldoo;Leho;Ldws;)V",
-        "args": [
-          "this",
-          "arg1",
-          "arg2"
-        ]
-      }
-    },
-    {
-      "id": "inspector-font",
-      "target": "doo.sxw",
-      "transform": "WRAP_OBJECT_RETURN",
-      "bridge": {
-        "method": "font",
-        "descriptor": "(Lcom/bitwig/graphics/OMF;)Lcom/bitwig/graphics/OMF;",
-        "args": []
-      }
-    },
-    {
-      "id": "inspector-direct",
-      "target": "dws.sxw",
-      "transform": "REPLACE_INVOKE",
-      "bridge": {
-        "method": "direct",
-        "descriptor": "(Ldws;Lcom/bitwig/graphics/mew;)V",
-        "args": []
-      },
-      "match": {
-        "opcode": "INVOKEVIRTUAL",
-        "target": "dws.direct",
-        "occurrence": 1
-      }
-    },
-    {
-      "id": "inspector-layer",
-      "target": "dws.sxw",
-      "transform": "REPLACE_INVOKE",
-      "bridge": {
-        "method": "layer",
-        "descriptor": "(Ldws;Lcom/bitwig/graphics/mew;D)V",
-        "args": []
-      },
-      "match": {
-        "opcode": "INVOKEVIRTUAL",
-        "target": "dws.layer",
-        "occurrence": 1
-      }
-    }
-  ],
   "requires": [
+    {
+      "id": "browser-framework",
+      "min_version": "0.4.0-dev.1"
+    },
     {
       "id": "preferences-composition-framework",
       "min_version": "1.0.0"
     }
   ],
   "registrations": [
+    {
+      "id": "browser",
+      "consumer": "browser-framework",
+      "descriptor": "browser.properties",
+      "jar": "helper.jar"
+    },
     {
       "id": "preferences",
       "consumer": "preferences-composition-framework",

@@ -1,29 +1,58 @@
-# Inspector Font Control 1.5.1
+# BitwigMods for Patchbay Launcher
 
-[https://bitwigmods.com](https://bitwigmods.com)
+![Visual Device Browser in Bitwig Studio](images/0.webp)
 
-[https://bitwigmods.gumroad.com](https://bitwigmods.gumroad.com)
+[Latest release](https://github.com/Bitwigmods/Bitwig-mods/releases/latest) · [Website](https://bitwigmods.com) · [Email support](mailto:bitwigmods@gmail.com)
 
-[https://bitwigmods.com/#manuals](https://bitwigmods.com/#manuals)
+| Mod | Try it free | Personal license |
+|---|---|---|
+| [Visual Device Browser 4.8.2](https://drive.google.com/file/d/1WKGXQWbQueu__SCrAdMh4BrBGLVZ1SLO/view?usp=drive_link) | Assign up to 25 thumbnails | [Buy on Gumroad · €10+](https://bit.ly/visualdevicebrowser) |
+| [Inspector Font Control 1.5.1](https://drive.google.com/file/d/15ZCsAyPHczVVxD2jmPUY5xybStP7ppWk/view?usp=drive_link) | Preview colors | [Buy on Gumroad · €5+](https://bit.ly/inspectorfontcontrol) |
 
-Experimental Patchbay mod for Bitwig Studio 6.1.10 Windows x64. Requires Preferences Composition Framework 1.0.0 or later and the matching Patchbay map. No other theme or browser mod is required.
-In Settings → Mods → Inspector Font Control choose Text and heading color or Number color → Open palette…. Select a swatch to preview Track volume and −12.5 dB together. Current and New show the color codes. Apply saves the chosen color. Cancel discards it. Gold and Theme default are also available directly in each menu. The preview uses a sample font and white to represent theme-controlled text.
+Click a mod name to download its ZIP. Both downloads open in Google Drive. Select **Download** to save the ZIP. Each license is a separate one-time purchase. Use your Gumroad key on the license screen of the corresponding mod.
 
-The mod first tries a Java desktop window. When Bitwig runs in headless mode it tries a separate local palette process using the bundled Java launcher. This requires javaw.exe or java.exe and desktop support. No network connection is used.
+## Visual Device Browser
 
+**New in 4.8.0** — Choose separate fonts and sizes for the right-click menu and category editor under **Settings → Mods → Visual Device Browser**. The menu and its submenus default to 16 px. The editor defaults to 15 px. Both support 12–24 px.
 
-Close Bitwig. Extract inspector-font-control into the active Patchbay mods directory. The folder should directly contain mod.json. Enable the mod and its dependency, then launch through Patchbay. Open Settings → Mods → Inspector Font Control.
+[Download Visual Device Browser 4.8.2](https://drive.google.com/file/d/1WKGXQWbQueu__SCrAdMh4BrBGLVZ1SLO/view?usp=drive_link) · [Browse GitHub releases](https://github.com/Bitwigmods/Bitwig-mods/releases)
 
-Version 1.5 starts with fresh style preferences. Text and heading font defaults to Lato Semibold in yellow (#BFBF00). Number font defaults to Lato Light in gold (#FFD700). Previous 1.4 style preferences remain stored separately. Activation and enable state use the existing settings. Each menu offers Bitwig default, seven built-in faces and their compact versions at 90% size. Minimal Dark may substitute its own fonts. Text is restyled at drawing time, so alignment and clipping can vary. Restart after changes if needed.
+Recognize a plug-in by its controls? Assign a screenshot, filter by manufacturer or format, then drag the device into your project. Switch to a text list whenever you want more names on screen.
 
-A string whose first letter or digit is a digit is treated as numeric, including signed values and percentages. A mixed string such as Track 2 counts as a label. Compare a track, clip and note selection. Reselect the item or restart via Patchbay if cached text does not refresh.
+<details>
+<summary>Show the browser with custom thumbnails</summary>
 
-This build targets standard text drawn within the Inspector panel. Custom controls, icons, cached layers and separate popups may keep their own styling. Test on an empty project first. If launch or drawing fails, close Bitwig, disable Inspector Font Control in Patchbay and relaunch. No original application files need to be replaced.
+![Waves effects with custom screenshots](images/1.webp)
 
-## Gumroad activation
+</details>
 
-Without a license you can preview colors. The mod leaves Bitwig styling unchanged until activation. Open Settings → Mods → Inspector Font Control → Gumroad license → Activate / check status. Paste the key from your Gumroad purchase into the masked field. Click OK, wait for confirmation, then reopen settings. If the panel has not refreshed, restart via Patchbay.
+## Inspector Font Control
 
-Visual Device Browser licenses are separate.
+**New in 1.5.0** — Set separate fonts for labels and numbers. Compact options use 90% of the original size. The new style settings start with yellow Lato Semibold labels and gold Lato Light numbers. Existing activation and enable settings carry over. Preview colors for free. Applying styles requires an Inspector Font Control license.
 
-Only activation sends the license key and product ID to Gumroad over HTTPS. This build does not count uses or send hardware identifiers. It stores a local receipt derived from the key, product, profile path and computer name in %USERPROFILE%\.inspector-font-control\activation.dat. No plaintext key is saved by the mod. Once activated, it works offline. Purchases are checked at activation only. To clear local activation close Bitwig and remove that file.
+[Download Inspector Font Control 1.5.1](https://drive.google.com/file/d/15ZCsAyPHczVVxD2jmPUY5xybStP7ppWk/view?usp=drive_link) · [PDF and EPUB manuals](https://bitwigmods.com/#ifcmanual)
+
+ This mod is experimental.
+
+![Bitwig Studio with a customized Inspector on the left](images/8.webp)
+
+### Inspector detail
+
+<img src="images/inspector-1.5.webp" width="194" alt="Inspector Font Control 1.5 with light labels and gold values">
+
+The clip Inspector shows custom label and number styles for Position, Length and Tempo.
+
+## Install through Patchbay Launcher
+
+Built against Bitwig Studio 6.1.10 on Windows x64. Use a matching Patchbay map. macOS and Linux compatibility is unverified.
+
+1. Open **Sources → Mods → + Add**.
+2. Enter `Bitwigmods/Bitwig-mods`. Leave **Which release files** empty.
+3. Click **Check**, add the source and select the mods you want.
+4. Install and enable the required frameworks, then launch Bitwig through Patchbay.
+
+Both mods require `preferences-composition-framework` 1.0.0 or later. Visual Device Browser also requires `browser-framework` 0.4.0-dev.1 or later.
+
+For manual installation, choose **Mods → Add Mod…** and select an individual mod ZIP. Enable it with **Load**.
+
+Independent third-party mods. Bitwig GmbH does not sponsor or endorse this project.

@@ -1,0 +1,172 @@
+{
+  "manifest_version": 2,
+  "mod": {
+    "id": "editor-color-control",
+    "name": "Piano Roll: Editor Color Control",
+    "version": "2.9.0",
+    "author": "BitwigMods",
+    "description": "Free. Customize piano roll and Arranger backgrounds, grid lines and MIDI note colors. Adjust classic gray and custom color darkness separately.\nhttps://bitwigmods.com/#free",
+    "documentation": "readme"
+  },
+  "built_against": {
+    "bitwig_version": "6.1.10",
+    "platform": "windows",
+    "architecture": "x64"
+  },
+  "helper": {
+    "jar": "helper.jar",
+    "class": "johan.ecc.Editor"
+  },
+  "targets": {
+    "Ghf.mJ_": {
+      "kind": "method",
+      "owner": "com/bitwig/flt/widget/core/timeline/Ghf",
+      "name": "mJ_",
+      "descriptor": "()LiK;"
+    },
+    "eys.mJ_": {
+      "kind": "method",
+      "owner": "com/bitwig/flt/widget/core/timeline/eys",
+      "name": "mJ_",
+      "descriptor": "()LiK;"
+    },
+    "LgX.sxw": {
+      "kind": "method",
+      "owner": "com/bitwig/flt/widget/core/timeline/LgX",
+      "name": "sxw",
+      "descriptor": "(F)LiK;"
+    },
+    "bsh.sxw": {
+      "kind": "method",
+      "owner": "bsh",
+      "name": "sxw",
+      "descriptor": "(LHR;LNS;ZFLcom/bitwig/flt/prefs/WDX;DZ)LiK;"
+    },
+    "TBX.ecc0": {
+      "kind": "method",
+      "owner": "com/bitwig/graphics/render_commands/TBX",
+      "name": "sxw",
+      "descriptor": "(DDLjava/lang/String;LiK;)V"
+    },
+    "TBX.ecc1": {
+      "kind": "method",
+      "owner": "com/bitwig/graphics/render_commands/TBX",
+      "name": "sxw",
+      "descriptor": "(DDLjava/lang/String;LiK;Z)V"
+    }
+  },
+  "hooks": [
+    {
+      "id": "ecc-editor-ghf",
+      "target": "Ghf.mJ_",
+      "transform": "WRAP_OBJECT_RETURN",
+      "bridge": {
+        "method": "editor",
+        "descriptor": "(LiK;)LiK;",
+        "args": []
+      }
+    },
+    {
+      "id": "ecc-arrange-eys",
+      "target": "eys.mJ_",
+      "transform": "WRAP_OBJECT_RETURN",
+      "bridge": {
+        "method": "arrange",
+        "descriptor": "(LiK;)LiK;",
+        "args": []
+      }
+    },
+    {
+      "id": "ecc-begin-grid",
+      "target": "LgX.sxw",
+      "transform": "INSERT_AT_ENTRY",
+      "bridge": {
+        "method": "beginGrid",
+        "descriptor": "(F)V",
+        "args": [
+          "arg1"
+        ]
+      }
+    },
+    {
+      "id": "ecc-grid-lgx",
+      "target": "LgX.sxw",
+      "transform": "WRAP_OBJECT_RETURN",
+      "bridge": {
+        "method": "grid",
+        "descriptor": "(LiK;)LiK;",
+        "args": []
+      }
+    },
+    {
+      "id": "ecc-begin-note",
+      "target": "bsh.sxw",
+      "transform": "INSERT_AT_ENTRY",
+      "bridge": {
+        "method": "beginNote",
+        "descriptor": "(LHR;FZ)V",
+        "args": [
+          "arg1",
+          "arg4",
+          "arg8"
+        ]
+      }
+    },
+    {
+      "id": "ecc-note-bsh",
+      "target": "bsh.sxw",
+      "transform": "WRAP_OBJECT_RETURN",
+      "bridge": {
+        "method": "note",
+        "descriptor": "(LiK;)LiK;",
+        "args": []
+      }
+    },
+    {
+      "id": "ecc-preview-0",
+      "target": "TBX.ecc0",
+      "transform": "INSERT_AT_ENTRY",
+      "bridge": {
+        "method": "preview",
+        "descriptor": "(Ljava/lang/Object;DDLjava/lang/String;LiK;)V",
+        "args": [
+          "this",
+          "arg1",
+          "arg3",
+          "arg5",
+          "arg6"
+        ]
+      }
+    },
+    {
+      "id": "ecc-preview-1",
+      "target": "TBX.ecc1",
+      "transform": "INSERT_AT_ENTRY",
+      "bridge": {
+        "method": "preview",
+        "descriptor": "(Ljava/lang/Object;DDLjava/lang/String;LiK;)V",
+        "args": [
+          "this",
+          "arg1",
+          "arg3",
+          "arg5",
+          "arg6"
+        ]
+      }
+    }
+  ],
+  "requires": [
+    {
+      "id": "preferences-composition-framework",
+      "min_version": "1.0.0"
+    }
+  ],
+  "registrations": [
+    {
+      "id": "preferences",
+      "consumer": "preferences-composition-framework",
+      "descriptor": "preferences.properties",
+      "jar": "helper.jar"
+    }
+  ]
+}

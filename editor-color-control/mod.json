@@ -3,10 +3,10 @@
   "mod": {
     "id": "editor-color-control",
     "name": "Piano Roll: Editor Color Control",
-    "version": "2.9.0",
+    "version": "3.1.0",
+    "documentation": "readme",
     "author": "BitwigMods",
-    "description": "Free. Customize piano roll and Arranger backgrounds, grid lines and MIDI note colors. Adjust classic gray and custom color darkness separately.\nhttps://bitwigmods.com/#free",
-    "documentation": "readme"
+    "description": "Free. Adjust piano roll darkness below the editor or in Settings. Customize grid, Arranger and note colors. Windows 6.1.10.\nhttps://bitwigmods.com/#free\nhttps://bitwigmods.com/#eccmanual"
   },
   "built_against": {
     "bitwig_version": "6.1.10",
@@ -53,9 +53,27 @@
       "owner": "com/bitwig/graphics/render_commands/TBX",
       "name": "sxw",
       "descriptor": "(DDLjava/lang/String;LiK;Z)V"
+    },
+    "aMT.PDZ": {
+      "kind": "method",
+      "owner": "aMT",
+      "name": "PDZ",
+      "descriptor": "(LbMg;LbjI;)Ldws;"
     }
   },
   "hooks": [
+    {
+      "id": "ecc-track-view",
+      "target": "Ghf.mJ_",
+      "transform": "INSERT_AT_ENTRY",
+      "bridge": {
+        "method": "watch",
+        "descriptor": "(Ljava/lang/Object;)V",
+        "args": [
+          "this"
+        ]
+      }
+    },
     {
       "id": "ecc-editor-ghf",
       "target": "Ghf.mJ_",
@@ -152,6 +170,16 @@
           "arg5",
           "arg6"
         ]
+      }
+    },
+    {
+      "id": "ecc-footer",
+      "target": "aMT.PDZ",
+      "transform": "WRAP_OBJECT_RETURN",
+      "bridge": {
+        "method": "toolbar",
+        "descriptor": "(Ldws;)Ldws;",
+        "args": []
       }
     }
   ],

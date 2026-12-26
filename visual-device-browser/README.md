@@ -2,7 +2,7 @@
 
 **Version 4.8.2 · Bitwig Studio 6.1.10 · Windows x64**
 
-Find a plug-in by its screenshot, narrow the list by vendor or category, then drag it onto a track. The browser sits in Bitwig’s right sidebar. Switch between thumbnails and a text list without losing your search.
+Find a plug-in by its screenshot, narrow the list by vendor or category, then drag it onto a track. The browser sits in Bitwig’s right sidebar. Switch between thumbnails and a text list without losing your search or switch to the Bitwig default browser (for sample browsing etc) with one click on the big button at the top and vice versa to return to the Visual Device Browser.
 
 [GitHub releases](https://github.com/Bitwigmods/Bitwig-mods/releases) · [PDF and EPUB manuals](https://bitwigmods.com/#vdbmanual) · [Get a license](https://bitwigmods.com/vdb)
 

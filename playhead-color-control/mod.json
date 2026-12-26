@@ -1,0 +1,56 @@
+{
+  "manifest_version": 2,
+  "mod": {
+    "id": "playhead-color-control",
+    "name": "Playhead Color Control",
+    "version": "1.0.2",
+    "documentation": "readme",
+    "author": "BitwigMods",
+    "description": "Free. Customize the playback line with eight swatches or a HEX color. Windows x64, Bitwig 6.1.10.\nhttps://bitwigmods.com/#playhead\nhttps://bitwigmods.com/#pccmanual"
+  },
+  "built_against": {
+    "bitwig_version": "6.1.10",
+    "platform": "windows",
+    "architecture": "x64"
+  },
+  "helper": {
+    "jar": "helper.jar",
+    "class": "johan.pcc.Control"
+  },
+  "targets": {
+    "bsJ.paint": {
+      "kind": "method",
+      "owner": "bsJ",
+      "name": "sxw",
+      "descriptor": "(Lcom/bitwig/graphics/mew;DDDD)V"
+    }
+  },
+  "hooks": [
+    {
+      "id": "pcc-playhead",
+      "target": "bsJ.paint",
+      "transform": "INSERT_AT_ENTRY",
+      "bridge": {
+        "method": "paint",
+        "descriptor": "(Ljava/lang/Object;)V",
+        "args": [
+          "this"
+        ]
+      }
+    }
+  ],
+  "requires": [
+    {
+      "id": "preferences-composition-framework",
+      "min_version": "1.0.0"
+    }
+  ],
+  "registrations": [
+    {
+      "id": "preferences",
+      "consumer": "preferences-composition-framework",
+      "descriptor": "preferences.properties",
+      "jar": "helper.jar"
+    }
+  ]
+}

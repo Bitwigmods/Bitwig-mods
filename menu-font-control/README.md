@@ -6,6 +6,14 @@ Set the size of dropdown and right-click menus independently. Choose separate fo
 
 [Download the mod](https://github.com/Bitwigmods/Bitwig-mods/releases/download/menu-font-control-1.2.1/menu-font-control-1.2.1.zip) · [PDF and EPUB manuals](https://bitwigmods.com/#mfcmanual) · [Get a license from €5](https://bitwigmods.gumroad.com/l/wefms?wanted=true)
 
+## Dropdown and right-click menus
+
+| File menu | Right-click menu |
+| :--- | :--- |
+| <img src="file-menu.webp" width="370" alt="File commands and shortcuts in larger khaki text"> | <img src="context-menu.webp" width="370" alt="Audio clip context menu with khaki commands and dimmed unavailable actions"> |
+
+Both examples use **Khaki** (`#FFD1A3`). The theme controls the background and icons.
+
 ## Install
 
 1. Close Bitwig. Enable Framework: Settings (Preferences Composition Framework 1.0.0 or later) and a matching Patchbay map.
@@ -16,17 +24,29 @@ Set the size of dropdown and right-click menus independently. Choose separate fo
 
 Preview the palette for free. To apply changes, choose **Gumroad license → Activate / check status** and enter your Menu Font Control key. The key and product ID go to Gumroad over HTTPS. The local receipt supports offline use after activation.
 
-![Settings before activation](settings.webp)
+![Menu Font Control settings before activation, with both sizes at 110%](settings.webp)
+
+After activation, look for **Activated** in the license row and **Choose color…** in both color controls.
 
 ## Try two menu sizes
 
-Set **Menu font size** to 100% and **Right-click menu font size** to 115%. Open Clip, then right-click a clip to compare. Both default to 110% and range from 85% to 130%. Use Khaki (`#FFD1A3`) for the default text color. Compact faces reduce the selected size by another 10%.
+1. Set **Menu font size** to 100% and **Right-click menu font size** to 115%.
+2. Open the **Clip** menu, then right-click a clip to compare the text sizes.
+3. Adjust either size from 85% to 130% in steps of 5%. Both start at 110%.
 
-<details><summary>Reference screenshot of the Clip menu before styling</summary>
+<img src="bitwig-workspace.webp" width="700" alt="Bitwig Studio with the track context menu open over the arrangement">
 
-<img src="clip-menu.webp" width="300" alt="The original Clip menu with commands and shortcuts">
+## Choose fonts and colors
 
-</details>
+Use **Menu text font** for command names and **Shortcut font** for key combinations. For example, try Lato Medium for commands and Lato Light for shortcuts. Compact variants reduce the selected size by another 10%.
+
+<img src="font-choices.webp" width="320" alt="Font picker with Bitwig default, Lato, Source Code Pro, CP Mono and compact variants">
+
+Open **Menu text color** or **Shortcut color**, choose **Open palette…**, pick a swatch and click **Apply**. To return to the original look, turn off **Enable Menu styling** and reopen the menu.
+
+### Original Clip menu for reference
+
+<img src="clip-menu.webp" width="290" alt="Clip menu before styling with the original text color">
 
 ## Compatibility
 

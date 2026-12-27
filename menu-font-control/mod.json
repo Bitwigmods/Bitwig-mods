@@ -1,0 +1,182 @@
+{
+  "manifest_version": 2,
+  "mod": {
+    "id": "menu-font-control",
+    "name": "Interface: Menu Font Control",
+    "version": "1.2.1",
+    "author": "Johan & ChatGPT",
+    "description": "Size dropdown and right-click menus separately. Customize command and shortcut fonts and colors. Free palette preview. License required to apply.\nhttps://bitwigmods.com/#menu-font-control\nhttps://bitwigmods.gumroad.com/l/wefms?wanted=true\nhttps://bitwigmods.com/#mfcmanual",
+    "documentation": "readme"
+  },
+  "built_against": {
+    "bitwig_version": "6.1.10",
+    "platform": "windows",
+    "architecture": "x64"
+  },
+  "helper": {
+    "jar": "helper.jar",
+    "class": "johan.menu.MenuControl"
+  },
+  "targets": {
+    "paint": {
+      "kind": "method",
+      "owner": "dvH",
+      "name": "sxw",
+      "descriptor": "(Lcom/bitwig/graphics/mew;)V"
+    },
+    "opacity": {
+      "kind": "method",
+      "owner": "iK",
+      "name": "sxw",
+      "descriptor": "(F)LiK;"
+    },
+    "lookup": {
+      "kind": "method",
+      "owner": "doo",
+      "name": "sxw",
+      "descriptor": "(Leho;Ldws;)Lcom/bitwig/graphics/OMF;"
+    },
+    "fontdoo": {
+      "kind": "method",
+      "owner": "dvH",
+      "name": "sxw",
+      "descriptor": "(Ldoo;)V"
+    },
+    "fonteho": {
+      "kind": "method",
+      "owner": "dvH",
+      "name": "sxw",
+      "descriptor": "(Leho;)V"
+    },
+    "fontdvT": {
+      "kind": "method",
+      "owner": "dvH",
+      "name": "sxw",
+      "descriptor": "(LdvT;)V"
+    },
+    "context1": {
+      "kind": "method",
+      "owner": "dws",
+      "name": "sxw",
+      "descriptor": "(LdMg;LdHR;)V"
+    },
+    "context2": {
+      "kind": "method",
+      "owner": "dws",
+      "name": "sxw",
+      "descriptor": "(LdMg;DDLeqI;)V"
+    }
+  },
+  "hooks": [
+    {
+      "id": "menu-begin",
+      "target": "paint",
+      "transform": "INSERT_AT_ENTRY",
+      "bridge": {
+        "method": "begin",
+        "descriptor": "(LdvH;)V",
+        "args": [
+          "this"
+        ]
+      }
+    },
+    {
+      "id": "menu-paint",
+      "target": "paint",
+      "transform": "REPLACE_INVOKE",
+      "bridge": {
+        "method": "tint",
+        "descriptor": "(LiK;F)LiK;",
+        "args": []
+      },
+      "match": {
+        "opcode": "INVOKEVIRTUAL",
+        "target": "opacity",
+        "occurrence": 1
+      }
+    },
+    {
+      "id": "menu-fontdoo",
+      "target": "fontdoo",
+      "transform": "REPLACE_INVOKE",
+      "bridge": {
+        "method": "typeface",
+        "descriptor": "(Ldoo;Leho;Ldws;)Lcom/bitwig/graphics/OMF;",
+        "args": []
+      },
+      "match": {
+        "opcode": "INVOKEVIRTUAL",
+        "target": "lookup",
+        "occurrence": 1
+      }
+    },
+    {
+      "id": "menu-fonteho",
+      "target": "fonteho",
+      "transform": "REPLACE_INVOKE",
+      "bridge": {
+        "method": "typeface",
+        "descriptor": "(Ldoo;Leho;Ldws;)Lcom/bitwig/graphics/OMF;",
+        "args": []
+      },
+      "match": {
+        "opcode": "INVOKEVIRTUAL",
+        "target": "lookup",
+        "occurrence": 1
+      }
+    },
+    {
+      "id": "menu-fontdvT",
+      "target": "fontdvT",
+      "transform": "REPLACE_INVOKE",
+      "bridge": {
+        "method": "typeface",
+        "descriptor": "(Ldoo;Leho;Ldws;)Lcom/bitwig/graphics/OMF;",
+        "args": []
+      },
+      "match": {
+        "opcode": "INVOKEVIRTUAL",
+        "target": "lookup",
+        "occurrence": 1
+      }
+    },
+    {
+      "id": "menu-context1",
+      "target": "context1",
+      "transform": "INSERT_AT_ENTRY",
+      "bridge": {
+        "method": "markContext",
+        "descriptor": "(LdMg;)V",
+        "args": [
+          "arg1"
+        ]
+      }
+    },
+    {
+      "id": "menu-context2",
+      "target": "context2",
+      "transform": "INSERT_AT_ENTRY",
+      "bridge": {
+        "method": "markContext",
+        "descriptor": "(LdMg;)V",
+        "args": [
+          "arg1"
+        ]
+      }
+    }
+  ],
+  "requires": [
+    {
+      "id": "preferences-composition-framework",
+      "min_version": "1.0.0"
+    }
+  ],
+  "registrations": [
+    {
+      "id": "preferences",
+      "consumer": "preferences-composition-framework",
+      "descriptor": "preferences.properties",
+      "jar": "helper.jar"
+    }
+  ]
+}

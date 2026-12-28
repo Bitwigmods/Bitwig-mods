@@ -3,10 +3,10 @@
   "mod": {
     "id": "editor-color-control",
     "name": "Piano Roll: Editor Color Control",
-    "version": "3.1.0",
+    "version": "3.4.0",
     "documentation": "readme",
     "author": "BitwigMods",
-    "description": "Free. Adjust piano roll darkness below the editor or in Settings. Customize grid, Arranger and note colors. Windows 6.1.10.\nhttps://bitwigmods.com/#free\nhttps://bitwigmods.com/#eccmanual"
+    "description": "Paid (EUR 5 minimum). Preview colors for free. Activate with an Editor Color Control Gumroad key to apply piano roll, grid and note colors. Windows x64, experimental macOS and Linux.\nhttps://bitwigmods.com/#editor-color-control\nhttps://bitwigmods.com/#eccmanual"
   },
   "built_against": {
     "bitwig_version": "6.1.10",
@@ -21,12 +21,6 @@
     "Ghf.mJ_": {
       "kind": "method",
       "owner": "com/bitwig/flt/widget/core/timeline/Ghf",
-      "name": "mJ_",
-      "descriptor": "()LiK;"
-    },
-    "eys.mJ_": {
-      "kind": "method",
-      "owner": "com/bitwig/flt/widget/core/timeline/eys",
       "name": "mJ_",
       "descriptor": "()LiK;"
     },
@@ -80,16 +74,6 @@
       "transform": "WRAP_OBJECT_RETURN",
       "bridge": {
         "method": "editor",
-        "descriptor": "(LiK;)LiK;",
-        "args": []
-      }
-    },
-    {
-      "id": "ecc-arrange-eys",
-      "target": "eys.mJ_",
-      "transform": "WRAP_OBJECT_RETURN",
-      "bridge": {
-        "method": "arrange",
         "descriptor": "(LiK;)LiK;",
         "args": []
       }

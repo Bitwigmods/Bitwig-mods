@@ -1,52 +1,65 @@
 # Editor Color Control
 
-**Free Bitwig Studio mod · Version 3.1.0 · Windows x64**
+**Bitwig Studio · Piano Roll · v3.4.0**  
+[Download the mod](https://github.com/Bitwigmods/Bitwig-mods/releases/download/editor-color-control-3.4.0/editor-color-control-3.4.0.zip) · [Try the interactive demo](https://bitwigmods.com/#editor-color-control) · [Buy on Gumroad · €5+](https://bitwigmods.gumroad.com/l/fyejcp?wanted=true) · [PDF & EPUB manuals](https://bitwigmods.com/#eccmanual)
 
-Switch between a dark green piano roll and the classic gray look of earlier Bitwig versions. Adjust the darkness directly below the editor while your MIDI notes stay in view. No license key is required.
+Switch between a custom piano roll and Bitwig’s classic gray with one click. Adjust the darkness below the editor while your MIDI notes stay in view. Each background remembers its own setting.
 
-[Download 3.1.0](https://github.com/Bitwigmods/Bitwig-mods/releases/download/editor-color-control-3.1.0/editor-color-control-3.1.0.zip) · [PDF and EPUB manuals](https://bitwigmods.com/#eccmanual) · [Interactive demo](https://bitwigmods.com/#free)
+> **Upgrading from a free version?** Version 3.4.0 is a paid upgrade. You can preview the palette for free. Applying colors and using the live slider require an Editor Color Control license. Keep your previous version if you prefer the free edition.
 
-![Dark green piano roll with a live darkness slider set to 45%](piano-roll-31.webp)
+## Dark green
 
-## Install or update with Patchbay Launcher
+![Dark green piano roll with the darkness slider at 45% and Classic gray switched off](piano-roll-31.webp)
 
-Built for Bitwig Studio 6.1.10 on Windows x64. Use a matching Patchbay map and Preferences Composition Framework 1.0.0 or later. macOS and Linux are untested.
+*Dark green at 45% · `#091913`*  
+Start with the preset base color `#102E23`. Drag the slider right to darken the background or left to lighten it. Release to save. A fresh installation starts at 50% darkness.
 
-1. If upgrading from 2.9, note your preferred background color and darkness first. Close Bitwig Studio.
-2. Refresh the **Bitwigmods/Bitwig-mods** source in Patchbay Launcher and install or update **Piano Roll: Editor Color Control**. Alternatively, choose **Mods → Add Mod** and select the intact `editor-color-control-3.1.0.zip`.
-3. Keep only one version active. Enable the mod and its framework, launch Bitwig through Patchbay and open a MIDI clip.
+## Classic gray
 
-## Adjust the piano roll while you work
+![Classic gray piano roll at 75% darkness with white, gold and purple MIDI notes](classic-gray-31.webp)
 
-Find **Classic gray** beside the horizontal scroll bar at the bottom of the detail editor.
+*Classic gray at 75% · `#424242`*  
+Click **Classic gray** beside the horizontal scroll bar. For a lighter background, try the default 36% setting. Click again to return to your custom color.
 
-- Click **Classic gray** to switch backgrounds. Each background remembers its own darkness level.
-- Drag the slider right to darken the background or left to lighten it. Release to save. The setting applies to all note editors.
-- Version 3.1 gives the label, slider and color readout separate space. In a narrow window, the HEX value disappears first.
+## Install with Patchbay Launcher
 
-The HEX value shows the background before Bitwig shades individual rows. The example above uses a green base of `#102E23` at 45% darkness, giving `#091913`. A fresh installation starts at 50% (`#081712`).
+Built for **Bitwig Studio 6.1.10 on Windows x64**. macOS and Linux support is experimental. Use the same ZIP with a matching Patchbay map. Activation and the palette require Java 21 or later with Java Desktop.
 
-## Classic gray in one click
+1. Close Bitwig Studio.
+2. Refresh the **Bitwigmods/Bitwig-mods** source and install **Piano Roll: Editor Color Control**. For manual installation, choose **Mods → Add Mod** and select the unopened `editor-color-control-3.4.0.zip`.
+3. Enable **Preferences Composition Framework 1.0.0** or later and one version of Editor Color Control. Launch Bitwig through Patchbay.
 
-![Classic gray piano roll at 75% darkness with colored MIDI notes](classic-gray-31.webp)
+## Activate your license
 
-The example shows 75% darkness (`#424242`). For a lighter look, try the default 36% (`#969696`). Click **Classic gray** again to return to your custom background.
+1. Open **Settings → Mods → Editor Color Control → Gumroad license**.
+2. Choose **Activate license…**, paste your [Editor Color Control key](https://bitwigmods.gumroad.com/l/fyejcp?wanted=true) and click **OK**.
+3. Check for **Status: Activated** in Settings. Open a MIDI clip to see the slider.
 
-## Customize the palette
+Activation sends your key and the product ID to Gumroad over HTTPS. A local receipt lets you work offline afterward. Keys for other mods won’t activate this one.
 
-Open **Settings → Mods → Editor Color Control**.
+## Customize the editor
 
-- **Show darkness slider below the editor** shows or hides the control bar.
-- **Open color palette & darkness…** lets you set both darkness levels and choose colors for the note editor, Arranger, grid lines and MIDI notes. Pitch colors repeat every octave.
-- **OK** saves palette edits. **Cancel** discards them. Changes saved on the editor bar are independent.
-- **Reset darkness** restores both percentages. **Dark green preset** resets all palette rows.
+Open **Settings → Mods → Editor Color Control → Open color palette & darkness…**.
 
-<img src="settings-31.webp" width="430" alt="Editor Color Control settings and individual color overrides">
+| Control | What it changes |
+| --- | --- |
+| ECC01 | Piano roll background |
+| ECC03–04 | Strong and light grid lines |
+| ECC05–07 | Normal, selected and muted notes. Selected and muted overrides are experimental. |
+| ECC08–19 | Individual pitch colors that repeat every octave |
 
-## Troubleshooting
+Select **OK** to save palette edits or **Cancel** to discard them. **Reset darkness** restores both percentages. **Dark green preset** resets the entire palette.
 
-To use your theme’s background, keep custom colors enabled and turn off both **Classic gray** and **ECC01 Note editor**. If the editor does not refresh, zoom one step. The palette needs Java Desktop. Selected and muted note overrides are experimental.
+ECC02 was retired to keep existing color settings under their original numbers. Use Arrangement Color Control separately for the Arranger background.
 
-For help, email [support@bitwigmods.com](mailto:support@bitwigmods.com) with your Bitwig and Patchbay versions and the steps to reproduce the issue.
+<details>
+<summary><strong>Troubleshooting</strong></summary>
 
-[BitwigMods.com](https://bitwigmods.com/)
+- **Missing slider** — Enable **Show darkness slider below the editor**. If the editor was already open during activation, reopen it or restart Bitwig once.
+- **Restore your theme** — Leave custom colors enabled and turn off both **Classic gray** and **ECC01 Note editor**. Zoom one step if the view needs refreshing.
+- **Palette or activation window missing** — Check that Java Desktop is available. On macOS and Linux, check `JAVA_HOME` and restart Patchbay after changing it.
+- **Activation failed** — Check your connection and the product name on your Gumroad receipt. Keep your license key private.
+
+</details>
+
+[BitwigMods.com](https://bitwigmods.com/) · [Support](mailto:support@bitwigmods.com)

@@ -1,0 +1,66 @@
+{
+  "manifest_version": 2,
+  "mod": {
+    "id": "arrangement-color-control",
+    "name": "Arranger: Arrangement Color Control",
+    "version": "1.3.0",
+    "documentation": "readme",
+    "author": "BitwigMods",
+    "description": "Paid. Preview colors for free. Activate with an Arrangement Color Control Gumroad key to apply custom or classic gray backgrounds. Windows x64, experimental macOS and Linux.\nhttps://bitwigmods.com/#arrangement-color-control\nhttps://bitwigmods.com/#accmanual"
+  },
+  "built_against": {
+    "bitwig_version": "6.1.10",
+    "platform": "windows",
+    "architecture": "x64"
+  },
+  "helper": {
+    "jar": "helper.jar",
+    "class": "johan.acc.Arrangement"
+  },
+  "targets": {
+    "eys.mJ_": {
+      "kind": "method",
+      "owner": "com/bitwig/flt/widget/core/timeline/eys",
+      "name": "mJ_",
+      "descriptor": "()LiK;"
+    }
+  },
+  "hooks": [
+    {
+      "id": "acc-track-view",
+      "target": "eys.mJ_",
+      "transform": "INSERT_AT_ENTRY",
+      "bridge": {
+        "method": "watch",
+        "descriptor": "(Ljava/lang/Object;)V",
+        "args": [
+          "this"
+        ]
+      }
+    },
+    {
+      "id": "acc-arrange-eys",
+      "target": "eys.mJ_",
+      "transform": "WRAP_OBJECT_RETURN",
+      "bridge": {
+        "method": "arrange",
+        "descriptor": "(LiK;)LiK;",
+        "args": []
+      }
+    }
+  ],
+  "requires": [
+    {
+      "id": "preferences-composition-framework",
+      "min_version": "1.0.0"
+    }
+  ],
+  "registrations": [
+    {
+      "id": "preferences",
+      "consumer": "preferences-composition-framework",
+      "descriptor": "preferences.properties",
+      "jar": "helper.jar"
+    }
+  ]
+}

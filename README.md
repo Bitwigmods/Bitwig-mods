@@ -1,51 +1,85 @@
-# BitwigMods for Patchbay Launcher
+# BitwigMods
 
-![Visual Device Browser in Bitwig Studio](images/0.webp)
+Customize Bitwig Studio with a visual plug-in browser, independent font controls and colors for the piano roll and playhead.
 
-[Latest release](https://github.com/Bitwigmods/Bitwig-mods/releases/latest) · [Website](https://bitwigmods.com) · [Email support](mailto:bitwigmods@gmail.com)
+[Website](https://bitwigmods.com/) · [All releases](https://github.com/Bitwigmods/Bitwig-mods/releases) · [PDF and EPUB manuals](https://bitwigmods.com/#manuals) · [Email support](mailto:support@bitwigmods.com)
 
-| Mod | Try it free | Personal license |
-|---|---|---|
-| [Visual Device Browser 4.7.0](https://github.com/Bitwigmods/Bitwig-mods/releases/download/v1.0.0/visual-device-browser-4.7.0.zip) | Assign up to 25 thumbnails | [Buy on Gumroad · €10+](https://bit.ly/visualdevicebrowser) |
-| [Inspector Font Control 1.4.0](https://github.com/Bitwigmods/Bitwig-mods/releases/download/v1.0.0/inspector-font-control-1.4.0.zip) | Preview colors | [Buy on Gumroad · €5+](https://bit.ly/inspectorfontcontrol) |
+## Choose a mod
 
-Click a mod name to download its ZIP. Each license is a separate one-time purchase. Enter your Gumroad key in the corresponding mod’s settings.
+| Mod | Download | Try it free | License |
+| --- | --- | --- | --- |
+| [Visual Device Browser](#visual-device-browser) | [4.8.2](https://drive.google.com/file/d/1WKGXQWbQueu__SCrAdMh4BrBGLVZ1SLO/view?usp=drive_link) | Assign up to 25 thumbnails | [€10+](https://bitwigmods.com/vdb) |
+| [Inspector Font Control](#inspector-font-control) | [1.5.1](https://drive.google.com/file/d/15ZCsAyPHczVVxD2jmPUY5xybStP7ppWk/view?usp=drive_link) | Preview colors | [€5+](https://bitwigmods.com/ifc) |
+| [Menu Font Control](#menu-font-control) | [1.2.1](https://github.com/Bitwigmods/Bitwig-mods/releases/download/menu-font-control-1.2.1/menu-font-control-1.2.1.zip) | Preview colors | [€5+](https://bitwigmods.gumroad.com/l/wefms?wanted=true) |
+| [Editor Color Control](#editor-color-control) | [3.4.0](https://github.com/Bitwigmods/Bitwig-mods/releases/download/editor-color-control-3.4.0/editor-color-control-3.4.0.zip) | Preview the palette | [€5+](https://bitwigmods.gumroad.com/l/fyejcp?wanted=true) |
+| [Playhead Color Control](#playhead-color-control) | [1.0.2](https://github.com/Bitwigmods/Bitwig-mods/releases/download/playhead-color-control-1.0.2/playhead-color-control-1.0.2.zip) | All features | **Free** |
+
+Select a version number to download the mod. Each paid mod has its own one-time Gumroad license. The prices shown are minimums.
+
+## Install with Patchbay Launcher
+
+1. Close Bitwig Studio and open [Patchbay Launcher](https://bitwigmods.com/#patchbay).
+2. Add or refresh the **Bitwigmods/Bitwig-mods** source. For a manual install, choose **Mods → Add Mod** and select the downloaded ZIP without extracting it.
+3. Enable the mod and its required frameworks. Launch Bitwig through Patchbay.
+4. For paid features, open the corresponding mod’s settings and activate your Gumroad key. Playhead Color Control requires no key.
+
+Check each manual for supported platforms and Bitwig versions.
 
 ## Visual Device Browser
 
-Recognize a plug-in by its controls? Assign a screenshot, filter by manufacturer or format, then drag the device into your project. Switch to a text list whenever you want more names on screen.
+Recognize a plug-in by its controls? Give it a screenshot, filter by category or format, then drag it into your project. Switch to a text list to fit more names on screen.
+
+[Manuals](https://bitwigmods.com/#vdbmanual) · [Download 4.8.2](https://drive.google.com/file/d/1WKGXQWbQueu__SCrAdMh4BrBGLVZ1SLO/view?usp=drive_link)
 
 <details>
-<summary>Show the browser with custom thumbnails</summary>
+<summary>Show screenshots</summary>
 
-![Waves effects with custom screenshots](images/1.webp)
+<img src="./bwm-vdb-0.webp" width="300" alt="Waves effects with custom screenshots"> <img src="./bwm-vdb-5.webp" width="300" alt="Reverb and Delay selected above the filtered plugin list"> 
 
 </details>
 
 ## Inspector Font Control
 
-Choose a lighter font and set separate colors for labels and numeric values. Preview the colors before applying them. This mod is experimental.
+Set different fonts and colors for Inspector labels and values. Try light labels with gold numbers to make lengths and offsets easier to spot.
 
-![Bitwig Studio with a customized Inspector on the left](images/8.webp)
+[Manuals](https://bitwigmods.com/#ifcmanual) · [Download 1.5.1](https://drive.google.com/file/d/15ZCsAyPHczVVxD2jmPUY5xybStP7ppWk/view?usp=drive_link)
+
+<img src="./bwm-ifc-7.webp" width="880" alt="Bitwig Studio with the customized Inspector on the left"> 
+
+
+## Menu Font Control
+
+Style menu commands and keyboard shortcuts separately. Adjust text size and color in Bitwig menus and right-click menus.
+
+[Manuals](https://bitwigmods.com/#mfcmanual) · [Download 1.2.1](https://github.com/Bitwigmods/Bitwig-mods/releases/download/menu-font-control-1.2.1/menu-font-control-1.2.1.zip)
 
 <details>
-<summary>Show the Inspector close-up</summary>
+<summary>Show screenshots</summary>
 
-![Inspector with gold labels and values](images/7.webp)
+<img src="./bwm-mfc-8.webp" width="365" alt="Larger commands and shortcuts in the File menu, shown in Khaki (#FFD1A3)."> <img src="./bwm-mfc-10.webp" width="365" alt="A right-click menu with custom text colors over an audio waveform."> 
 
 </details>
 
-## Install through Patchbay Launcher
+## Editor Color Control
 
-Built against Bitwig Studio 6.1.10 on Windows x64. Use a matching Patchbay map. macOS and Linux compatibility is unverified.
+Switch between a custom piano roll and classic gray. Each background remembers its darkness setting. Customize grid lines and MIDI note colors by pitch.
 
-1. Open **Sources → Mods → + Add**.
-2. Enter `Bitwigmods/Bitwig-mods`. Leave **Which release files** empty.
-3. Click **Check**, add the source and select the mods you want.
-4. Install and enable the required frameworks, then launch Bitwig through Patchbay.
+**Upgrading from a free version?** Version 3.4.0 requires an Editor Color Control license for the live slider and color changes. Keep your previous version if you prefer the free edition.
 
-Both mods require `preferences-composition-framework` 1.0.0 or later. Visual Device Browser also requires `browser-framework` 0.4.0-dev.1 or later.
+[Manuals](https://bitwigmods.com/#eccmanual) · [Download 3.4.0](https://github.com/Bitwigmods/Bitwig-mods/releases/download/editor-color-control-3.4.0/editor-color-control-3.4.0.zip)
 
-For manual installation, choose **Mods → Add Mod…** and select an individual mod ZIP. Enable it with **Load**.
+<img src="./bwm-ecc-13.webp" width="880" alt="Bitwig piano roll with Classic gray off and the live slider at 45%, showing #091913"> <img src="./bwm-ecc-14.webp" width="880" alt="Bitwig piano roll with Classic gray enabled and the darkness slider set to 75%"> 
 
-Independent third-party mods. Bitwig GmbH does not sponsor or endorse this project.
+
+## Playhead Color Control
+
+Choose a playhead color that stands out against your clips and waveforms in the Arranger and audio editor.
+
+[Manuals](https://bitwigmods.com/#pccmanual) · [Download 1.0.2](https://github.com/Bitwigmods/Bitwig-mods/releases/download/playhead-color-control-1.0.2/playhead-color-control-1.0.2.zip)
+
+<img src="./bwm-pcc-17.webp" width="880" alt="Gold on blue in both views"> 
+
+
+## Support
+
+Email [support@bitwigmods.com](mailto:support@bitwigmods.com) with your operating system, Bitwig version, Patchbay version and the mod you’re using. Please leave license keys out of screenshots and messages.

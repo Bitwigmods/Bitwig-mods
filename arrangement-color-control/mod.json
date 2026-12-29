@@ -3,10 +3,10 @@
   "mod": {
     "id": "arrangement-color-control",
     "name": "Arranger: Arrangement Color Control",
-    "version": "1.3.0",
+    "version": "1.5.1",
     "documentation": "readme",
     "author": "BitwigMods",
-    "description": "Paid. Preview colors for free. Activate with an Arrangement Color Control Gumroad key to apply custom or classic gray backgrounds. Windows x64, experimental macOS and Linux.\nhttps://bitwigmods.com/#arrangement-color-control\nhttps://bitwigmods.com/#accmanual"
+    "description": "Paid. Preview colors for free. Activate with an Arrangement Color Control Gumroad key to apply custom or classic gray backgrounds and customize Arranger grid color and strength. Windows x64, experimental macOS and Linux.\nhttps://bitwigmods.com/#arrangement-color-control\nhttps://bitwigmods.com/#accmanual"
   },
   "built_against": {
     "bitwig_version": "6.1.10",
@@ -23,6 +23,18 @@
       "owner": "com/bitwig/flt/widget/core/timeline/eys",
       "name": "mJ_",
       "descriptor": "()LiK;"
+    },
+    "vertical": {
+      "kind": "method",
+      "owner": "bqB",
+      "name": "PDZ",
+      "descriptor": "(LeD;Lrq3;)LiK;"
+    },
+    "horizontal": {
+      "kind": "method",
+      "owner": "com/bitwig/flt/widget/core/timeline/LgX",
+      "name": "upb",
+      "descriptor": "(Lcom/bitwig/graphics/mew;DDLcom/bitwig/base/geom/h1p;)V"
     }
   },
   "hooks": [
@@ -46,6 +58,42 @@
         "method": "arrange",
         "descriptor": "(LiK;)LiK;",
         "args": []
+      }
+    },
+    {
+      "id": "acc-classify",
+      "target": "vertical",
+      "transform": "INSERT_AT_ENTRY",
+      "bridge": {
+        "method": "classify",
+        "args": [
+          "this",
+          "arg2"
+        ],
+        "descriptor": "(Ljava/lang/Object;Ljava/lang/Object;)V"
+      }
+    },
+    {
+      "id": "acc-verticalcolor",
+      "target": "vertical",
+      "transform": "WRAP_OBJECT_RETURN",
+      "bridge": {
+        "method": "verticalColor",
+        "args": [],
+        "descriptor": "(LiK;)LiK;"
+      }
+    },
+    {
+      "id": "acc-horizontal",
+      "target": "horizontal",
+      "transform": "INSERT_AT_ENTRY",
+      "bridge": {
+        "method": "horizontal",
+        "args": [
+          "this",
+          "arg1"
+        ],
+        "descriptor": "(Ljava/lang/Object;Ljava/lang/Object;)V"
       }
     }
   ],

@@ -12,7 +12,7 @@ Customize Bitwig Studio with a visual plug-in browser, independent font controls
 | [Inspector Font Control](#inspector-font-control) | [1.5.1](https://drive.google.com/file/d/15ZCsAyPHczVVxD2jmPUY5xybStP7ppWk/view?usp=drive_link) | Preview colors | [€5+](https://bitwigmods.com/ifc) |
 | [Menu Font Control](#menu-font-control) | [1.2.1](https://github.com/Bitwigmods/Bitwig-mods/releases/download/menu-font-control-1.2.1/menu-font-control-1.2.1.zip) | Preview colors | [€5+](https://bitwigmods.gumroad.com/l/wefms?wanted=true) |
 | [Editor Color Control](#editor-color-control) | [3.4.0](https://github.com/Bitwigmods/Bitwig-mods/releases/download/editor-color-control-3.4.0/editor-color-control-3.4.0.zip) | Preview the palette | [€5+](https://bitwigmods.gumroad.com/l/fyejcp?wanted=true) |
-| [Arrangement Color Control](#arrangement-color-control) | [1.3.0](https://github.com/Bitwigmods/Bitwig-mods/releases/download/arrangement-color-control-1.3.0/arrangement-color-control-1.3.0.zip) | Preview the palette | [€5+](https://bitwigmods.gumroad.com/l/rriqc?wanted=true) |
+| [Arrangement Color Control](#arrangement-color-control) | [1.5.1](https://github.com/Bitwigmods/Bitwig-mods/releases/download/arrangement-color-control-1.5.1/arrangement-color-control-1.5.1.zip) | Preview the palette | [€5+](https://bitwigmods.gumroad.com/l/rriqc?wanted=true) |
 | [Playhead Color Control](#playhead-color-control) | [1.0.2](https://github.com/Bitwigmods/Bitwig-mods/releases/download/playhead-color-control-1.0.2/playhead-color-control-1.0.2.zip) | All features | **Free** |
 
 Select a version number to download the mod. Each paid mod has its own one-time Gumroad license. The prices shown are minimums.
@@ -74,13 +74,13 @@ Switch between a custom piano roll and classic gray. Each background remembers i
 
 ## Arrangement Color Control
 
-Switch the Arranger between a custom background and classic gray. Each mode remembers its own darkness level. The piano roll stays independent.
+Give horizontal track lines, vertical grid lines and beat accents their own colors. Switch between a custom background and classic gray without changing the piano roll.
 
-[Manuals](https://bitwigmods.com/#accmanual) · [Download 1.3.0](https://github.com/Bitwigmods/Bitwig-mods/releases/download/arrangement-color-control-1.3.0/arrangement-color-control-1.3.0.zip) · [Buy on Gumroad · €5+](https://bitwigmods.gumroad.com/l/rriqc?wanted=true)
+[Download 1.5.1](https://github.com/Bitwigmods/Bitwig-mods/releases/download/arrangement-color-control-1.5.1/arrangement-color-control-1.5.1.zip) · [Manuals](https://bitwigmods.com/#accmanual) · [License · €5+](https://bitwigmods.gumroad.com/l/rriqc?wanted=true)
 
-![Dark green Arranger background](arrangement-color-control/Example_dark_green_Johan.webp)
+![Custom grid colors in the Bitwig Arranger](arrangement-color-control/Grid.webp)
 
-[View the palette and all five examples](arrangement-color-control/)
+[View settings, palette and examples](arrangement-color-control/)
 
 ## Playhead Color Control
 

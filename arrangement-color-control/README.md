@@ -4,7 +4,9 @@ Give horizontal track lines, vertical grid lines and beat accents their own colo
 
 [Download ZIP](https://github.com/Bitwigmods/Bitwig-mods/releases/download/arrangement-color-control-1.5.1/arrangement-color-control-1.5.1.zip) · [Manuals](https://bitwigmods.com/#accmanual) · [License · €5+](https://bitwigmods.gumroad.com/l/rriqc?wanted=true)
 
-![Custom grid colors in the Bitwig Arranger](Grid.webp)
+![Arrangement Color Control 1.5.1 with horizontal, vertical and accent settings](palette-1.5.1.png)
+
+[Website](https://bitwigmods.com/#arrangement-color-control) · [Email support](mailto:support@bitwigmods.com)
 
 ## Install and activate
 
@@ -49,6 +51,8 @@ Give horizontal track lines, vertical grid lines and beat accents their own colo
 **Save or discard changes** — Click Apply to save the base color and both darkness levels. Close or the window X discards edits made since the last Apply. Select Open background & grid palette… again to reopen the window or bring it to the front.
 
 ## Color the grid
+
+![Custom grid colors in the Bitwig Arranger](Grid.webp)
 
 **Enable the lines you want** — In Settings → Mods → Arrangement Color Control, enable Horizontal track lines, Vertical grid lines or Accent major vertical lines. Each switch works independently of the background.
 
